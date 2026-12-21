@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T18:11:53.937Z",
+  "generatedAt": "2026-12-21T18:11:46.745Z",
   "user": {
     "login": "motoki0805",
     "name": "motoki nanashima"
@@ -7,20 +7,20 @@
   "note": "GitHub API から算出した推定値です。GitHub 内部のカウントとは差が出ることがあります。",
   "includePrivate": true,
   "crossCheck": {
-    "searchMergedPrCount": 239,
-    "scannedMergedPrCount": 238,
+    "searchMergedPrCount": 240,
+    "scannedMergedPrCount": 239,
     "matches": false
   },
   "achievements": [
     {
       "id": "pull-shark",
       "name": "Pull Shark",
-      "count": 238,
+      "count": 239,
       "approximate": false,
       "currentTier": "x3",
       "nextThreshold": 1024,
-      "remaining": 786,
-      "ratio": 0.123
+      "remaining": 785,
+      "ratio": 0.124
     },
     {
       "id": "pair-extraordinaire",
@@ -65,7 +65,7 @@
     {
       "id": "yolo",
       "name": "YOLO",
-      "count": 217,
+      "count": 218,
       "approximate": false,
       "currentTier": "x1",
       "nextThreshold": null,

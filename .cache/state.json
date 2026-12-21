@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "username": "motoki0805",
   "complete": true,
-  "lastScanAt": "2026-12-20T18:11:52.166Z",
+  "lastScanAt": "2026-12-21T18:11:45.046Z",
   "quickdrawPublic": true,
   "quickdrawAny": true,
   "prs": {
@@ -3095,6 +3095,19 @@
       "createdAt": "2026-10-04T08:15:31Z",
       "closedAt": "2026-10-04T08:15:53Z",
       "updatedAt": "2026-10-04T08:15:53Z",
+      "reviewCount": 0,
+      "mergedByMe": true,
+      "hasCoauthoredCommit": false,
+      "commitsTruncated": false
+    },
+    "PR_kwDOV_zxJM8AAAABYqM8Aw": {
+      "id": "PR_kwDOV_zxJM8AAAABYqM8Aw",
+      "repo": null,
+      "number": null,
+      "isPublic": false,
+      "createdAt": "2026-12-21T10:21:32Z",
+      "closedAt": "2026-12-21T10:24:46Z",
+      "updatedAt": "2026-12-21T10:24:46Z",
       "reviewCount": 0,
       "mergedByMe": true,
       "hasCoauthoredCommit": false,
